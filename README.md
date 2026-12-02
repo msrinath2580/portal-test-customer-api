@@ -1,2 +1,3 @@
 # portal-test-customer-api
 Main repo: issues, PRs, builds and all deployment cases
+Release preparation: Customer API version 2.14.6.
