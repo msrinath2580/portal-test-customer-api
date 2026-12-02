@@ -6,3 +6,6 @@ Hotfix preparation: Production deployment test.
 
 
 Latest main build: Customer API development.
+
+
+Documentation update: Customer API setup instructions reviewed.
